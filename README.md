@@ -168,3 +168,4 @@ The model provides a consistent approach to analysing:
 The project combines **financial reporting, profitability analysis, exception analysis and payment review** into a single Excel-based reporting system.
 
 The primary objective was not simply to present financial data, but to make the data easier to analyse and to direct attention towards areas where further investigation or management action may be required.
+
